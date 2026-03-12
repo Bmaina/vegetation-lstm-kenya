@@ -1,0 +1,5 @@
+class_id,class_name,pixels,hectares,pct_area
+0,Recovering,732,73200.0,1.21
+1,Stable,10478,1047800.0,17.31
+2,Degrading,48482,4848200.0,80.11
+3,Drought-stressed,824,82400.0,1.36
